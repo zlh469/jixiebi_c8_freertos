@@ -1,0 +1,28 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "stlinkgdbtarget",
+            "request": "launch",
+            "name": "STM32Cube: ST-Link software reset",
+            "origin": "workspace",
+            "cwd": "${workspaceFolder}",
+            "preBuild": "${command:st-stm32-ide-debug-launch.build}",
+            "runEntry": "main",
+            "serverInterface": "SWD",
+            "serverInterfaceFrequency": "Auto",
+            "serverReset": "Software system reset",
+            "serverVerify": false,
+            "serverIncrementalFlashing": false,
+            "imagesAndSymbols": [
+                {
+                    "imageFileName": "${workspaceFolder}/build/Debug/jixiebi_c8_freertos.elf",
+                    "symbolFileName": "${workspaceFolder}/build/Debug/jixiebi_c8_freertos.elf"
+                }
+            ],
+            "preRunCommands": [
+                "monitor reset"
+            ]
+        }
+    ]
+}

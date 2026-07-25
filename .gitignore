@@ -1,0 +1,27 @@
+# Build and IDE output
+build/
+mx.scratch/
+.cache/
+compile_commands.json
+
+# Local toolchains and downloaded dependencies
+tools/
+
+# Generated documents and QA renders
+rendered_doc/
+competition_submission/
+*.docx
+*.pdf
+
+# Video production and analysis output
+video_analysis/
+video_frames*/
+video_production/*
+!video_production/assets/
+video_production/assets/*
+!video_production/assets/robot_overview.jpg
+*.mp4
+*.wav
+
+# Keep STM32CubeIDE project settings
+!.settings/
